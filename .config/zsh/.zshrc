@@ -48,5 +48,9 @@ eval "$(direnv hook zsh)"
 eval "$(atuin init zsh)"
 eval "$(pyenv init -)"
 
+export PYENV_ROOT="$HOME/.pyenv"
+[[ -d $PYENV_ROOT/bin ]] && export PATH="$PYENV_ROOT/bin:$PATH"
+eval "$(pyenv init -)"
+
 # Run only on first command
 [[ "$(pidof zsh)" == *' '* ]] || fastfetch
