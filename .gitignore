@@ -1,4 +1,4 @@
 *.pyc
 .config/tmux/plugins
-history.txt
+*history.txt
 .zcompdump
